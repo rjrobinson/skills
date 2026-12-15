@@ -118,6 +118,9 @@ def discover() -> list[dict]:
             "rel": f"./plugins/{name}",
             "has_skills": skill_md is not None,
             "has_commands": bool(command_files),
+            # Third-party skills credit their real author via plugins/<name>/author.json.
+            "author": json.loads((plugin_dir / "author.json").read_text(encoding="utf-8"))
+            if (plugin_dir / "author.json").is_file() else None,
         })
     return records
 
@@ -138,7 +141,7 @@ def build(records: list[dict]) -> None:
                 "name": r["name"],
                 "description": r["description"],
                 "version": DEFAULT_VERSION,
-                "author": own,
+                "author": r["author"] or own,
             },
         )
 
@@ -156,7 +159,7 @@ def build(records: list[dict]) -> None:
                     "description": r["description"],
                     "source": r["rel"],
                     "category": r["category"],
-                    "author": own,
+                    "author": r["author"] or own,
                 }
                 for r in records
             ],
