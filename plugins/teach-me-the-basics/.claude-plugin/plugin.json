@@ -1,0 +1,9 @@
+{
+  "name": "teach-me-the-basics",
+  "description": "Teach a concept (a codebase, system, function, workflow or idea) as a five-rung ladder from ELI5 up to staff level, with a checkpoint after each rung, teach-back questions in the learner's own words, a mnemonic per rung, and Mermaid diagrams. Use when the user says \"teach me the basics\" or asks to learn something \"from ELI5 to staff\". For a level-free, one-question Socratic dialogue, /socratic fits better.",
+  "version": "0.1.0",
+  "author": {
+    "name": "R.J. Robinson",
+    "email": "robertj.robinson@gmail.com"
+  }
+}

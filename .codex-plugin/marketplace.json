@@ -91,6 +91,13 @@
       "skills": "./plugins/start-worktree/skills/"
     },
     {
+      "name": "teach-me-the-basics",
+      "description": "Teach a concept (a codebase, system, function, workflow or idea) as a five-rung ladder from ELI5 up to staff level, with a checkpoint after each rung, teach-back questions in the learner's own words, a mnemonic per rung, and Mermaid diagrams. Use when the user says \"teach me the basics\" or asks to learn something \"from ELI5 to staff\". For a level-free, one-question Socratic dialogue, /socratic fits better.",
+      "source": "./plugins/teach-me-the-basics",
+      "category": "general",
+      "skills": "./plugins/teach-me-the-basics/skills/"
+    },
+    {
       "name": "visual-explainer",
       "description": "Generate beautiful, self-contained HTML pages that visually explain systems, code changes, plans, and data. Use when the user asks for a diagram, architecture overview, diff review, plan review, project recap, comparison table, or any visual explanation of technical concepts. Also use proactively when you are about to render a complex ASCII table (4+ rows or 3+ columns) \u2014 present it as a styled HTML page instead.",
       "source": "./plugins/visual-explainer",

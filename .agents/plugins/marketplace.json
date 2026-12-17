@@ -149,6 +149,18 @@
       "category": "general"
     },
     {
+      "name": "teach-me-the-basics",
+      "source": {
+        "source": "directory",
+        "path": "./plugins/teach-me-the-basics"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "general"
+    },
+    {
       "name": "visual-explainer",
       "source": {
         "source": "directory",
